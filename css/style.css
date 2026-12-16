@@ -1,0 +1,231 @@
+/* ===== General ===== */
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #1E293B;
+    background-color: #F4F7FB;
+}
+h1, h2, h3 {
+    color: #142D4E;
+    line-height: 1.2;
+}
+a {
+    color: #2563EB;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ===== Navigation and footer ===== */
+.navbar, footer {
+    background-color: #142D4E;
+    color: white;
+    padding: 16px 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px;
+}
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.navbar a, footer a {
+    color: white;
+    text-decoration: none;
+}
+.navbar .logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+.navbar .active {
+    border-bottom: 3px solid #60A5FA;
+}
+
+/* ===== Page sections ===== */
+.wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+.narrow {
+    max-width: 700px;
+}
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.hero div, .hero figure {
+    flex: 1;
+    margin: 0;
+}
+.hero h1 {
+    font-size: 44px;
+}
+.intro {
+    color: #2563EB;
+    font-weight: bold;
+}
+
+/* ===== Buttons ===== */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    margin-right: 10px;
+    background-color: #2563EB;
+    color: white;
+    border: 2px solid #2563EB;
+    border-radius: 8px;
+    font-size: 16px;
+    text-decoration: none;
+}
+.alt {
+    background-color: white;
+    color: #2563EB;
+}
+
+/* ===== Cards ===== */
+.grid, .stats, .steps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0;
+}
+.card {
+    background-color: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 20px;
+}
+.grid .card {
+    width: 30%;
+    flex-grow: 1;
+}
+a.card {
+    color: #1E293B;
+    text-decoration: none;
+}
+.steps {
+    list-style-position: inside;
+}
+.steps li, .stats .card {
+    flex: 1;
+}
+
+/* ===== Status badges ===== */
+.badge {
+    display: inline-block;
+    padding: 2px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+.badge.pending {
+    background-color: #FEF3C7;
+    color: #B45309;
+}
+.badge.in-progress {
+    background-color: #E3ECFD;
+    color: #2563EB;
+}
+.badge.resolved {
+    background-color: #E1F5EC;
+    color: #16A36A;
+}
+.note {
+    color: #64748B;
+    font-size: 14px;
+}
+
+/* ===== Forms ===== */
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #94A3B8;
+    border-radius: 8px;
+    font-size: 16px;
+}
+form .btn {
+    margin-top: 16px;
+}
+.success {
+    display: none;
+    background-color: #E1F5EC;
+    padding: 16px;
+}
+.success:target {
+    display: block;
+}
+
+/* ===== Track page ===== */
+.progress {
+    display: flex;
+    gap: 8px;
+    padding: 0;
+    list-style: none;
+}
+.progress li {
+    flex: 1;
+    border-top: 6px solid #E2E8F0;
+}
+.progress .done {
+    border-color: #2563EB;
+}
+
+/* ===== Dashboard ===== */
+.dash {
+    display: flex;
+}
+.dash aside {
+    width: 180px;
+    padding: 24px;
+    background-color: #142D4E;
+}
+.dash aside a {
+    display: block;
+    color: white;
+    margin-bottom: 16px;
+}
+.dash section {
+    flex: 1;
+    min-width: 0;
+    padding: 24px;
+}
+.stats strong {
+    display: block;
+    font-size: 30px;
+}
+.table {
+    overflow-x: auto;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+/* ===== Phones ===== */
+@media (max-width: 800px) {
+    .hero, .dash, .steps {
+        flex-direction: column;
+    }
+    .grid .card, .dash aside {
+        width: 100%;
+    }
+}

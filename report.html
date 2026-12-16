@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Report an Issue | CampusFix</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body class="page-report">
+        <header class="navbar">
+            <a class="logo" href="index.html">CampusFix</a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="report.html" class="active" aria-current="page">Report Issue</a>
+                <a href="track.html">Track Issue</a>
+                <a href="issues.html">All Issues</a>
+                <a href="login.html">Login</a>
+            </nav>
+        </header>
+        <main>
+            <section class="wrap narrow">
+                <h1>Report a campus issue</h1>
+                <p>Fields marked * are required.</p>
+                <p class="success" id="sent" role="status">Form completed. This is a prototype, so your report was not saved or sent.</p>
+                <form class="card" action="report.html#sent" method="get">
+                    <label for="title">Issue title *</label>
+                    <input id="title" name="title" required placeholder="Broken chair in lecture room">
+                    <label for="category">Category *</label>
+                    <select id="category" name="category" required>
+                        <option value="">Select a category</option>
+                        <option>Classrooms</option>
+                        <option>Wi-Fi / Internet</option>
+                        <option>Water</option>
+                        <option>Electricity</option>
+                        <option>Campus Facilities</option>
+                        <option>Other Services</option>
+                    </select>
+                    <label for="location">Where is the problem? *</label>
+                    <input id="location" name="location" required placeholder="Building, room or area">
+                    <label for="description">Describe the problem *</label><textarea id="description" name="description" rows="5" required minlength="20"></textarea>
+                    <label for="photo">Attach a photo (optional)</label>
+                    <input id="photo" type="file" accept="image/*">
+                    <button class="btn">Submit Report</button>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="report.html">Report Issue</a>
+                <a href="track.html">Track Issue</a>
+                <a href="issues.html">All Issues</a>
+                <a href="login.html">Login</a>
+            </nav>
+            <p>CampusFix, a university group project. © 2026 CampusFix Project Team</p>
+        </footer>
+    </body>
+</html>

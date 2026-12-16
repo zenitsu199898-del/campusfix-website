@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Staff Dashboard | CampusFix</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body class="page-dashboard">
+        <header class="navbar">
+            <a class="logo" href="index.html">CampusFix</a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="report.html">Report Issue</a>
+                <a href="track.html">Track Issue</a>
+                <a href="issues.html">All Issues</a>
+                <a href="login.html">Login</a>
+            </nav>
+        </header>
+        <main>
+            <div class="dash">
+                <aside>
+                    <a href="#reports">Reports</a>
+                    <a href="#stats">Statistics</a>
+                    <a href="login.html">Log out</a>
+                </aside>
+                <section>
+                    <h1>Welcome, staff member</h1>
+                    <p class="note">Sample data for demonstration only.</p>
+                    <div class="stats" id="stats">
+                        <div class="card"><strong>128</strong>Total
+                        </div>
+                        <div class="card"><strong>8</strong>Pending
+                        </div>
+                        <div class="card"><strong>24</strong>In Progress
+                        </div>
+                        <div class="card"><strong>96</strong>Resolved
+                        </div>
+                    </div>
+                    <h2 id="reports">Incoming reports</h2>
+                    <p>Select a title to see details. Status changes are not saved in this prototype.</p>
+                    <div class="table card">
+                        <table>
+                            <tr>
+                                <th>ID</th>
+                                <th>Title</th>
+                                <th>Category</th>
+                                <th>Location</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                            </tr>
+                            <tr>
+                                <td>CF-0006</td>
+                                <td>
+                                <details>
+                                    <summary>Broken socket in lab</summary>Example description. Location: Example Block B. Submitted: 12 Dec 2026.
+                                    <form>
+                                        <label>Status
+                                        <select>
+                                            <option selected>Pending</option>
+                                            <option>In Progress</option>
+                                            <option>Resolved</option>
+                                        </select></label>
+                                    </form>
+                                </details></td>
+                                <td>Electricity</td>
+                                <td>Example Block B</td>
+                                <td>12 Dec 2026</td>
+                                <td><span class="badge pending">Pending</span></td>
+                            </tr>
+                            <tr>
+                                <td>CF-0005</td>
+                                <td>
+                                <details>
+                                    <summary>Door will not close</summary>Example description. Location: Example Hall. Submitted: 10 Dec 2026.
+                                    <form>
+                                        <label>Status
+                                        <select>
+                                            <option selected>Pending</option>
+                                            <option>In Progress</option>
+                                            <option>Resolved</option>
+                                        </select></label>
+                                    </form>
+                                </details></td>
+                                <td>Campus Facilities</td>
+                                <td>Example Hall</td>
+                                <td>10 Dec 2026</td>
+                                <td><span class="badge pending">Pending</span></td>
+                            </tr>
+                            <tr>
+                                <td>CF-0004</td>
+                                <td>
+                                <details>
+                                    <summary>Wi-Fi signal drops</summary>Example description. Location: Example Library. Submitted: 8 Dec 2026.
+                                    <form>
+                                        <label>Status
+                                        <select>
+                                            <option>Pending</option>
+                                            <option selected>In Progress</option>
+                                            <option>Resolved</option>
+                                        </select></label>
+                                    </form>
+                                </details></td>
+                                <td>Wi-Fi / Internet</td>
+                                <td>Example Library</td>
+                                <td>8 Dec 2026</td>
+                                <td><span class="badge in-progress">In Progress</span></td>
+                            </tr>
+                            <tr>
+                                <td>CF-0003</td>
+                                <td>
+                                <details>
+                                    <summary>Leaking pipe</summary>Example description. Location: Example Block C. Submitted: 5 Dec 2026.
+                                    <form>
+                                        <label>Status
+                                        <select>
+                                            <option>Pending</option>
+                                            <option selected>In Progress</option>
+                                            <option>Resolved</option>
+                                        </select></label>
+                                    </form>
+                                </details></td>
+                                <td>Water</td>
+                                <td>Example Block C</td>
+                                <td>5 Dec 2026</td>
+                                <td><span class="badge in-progress">In Progress</span></td>
+                            </tr>
+                            <tr>
+                                <td>CF-0002</td>
+                                <td>
+                                <details>
+                                    <summary>Water tap repaired</summary>Example description. Location: Example Block C. Submitted: 2 Dec 2026.
+                                    <form>
+                                        <label>Status
+                                        <select>
+                                            <option>Pending</option>
+                                            <option>In Progress</option>
+                                            <option selected>Resolved</option>
+                                        </select></label>
+                                    </form>
+                                </details></td>
+                                <td>Water</td>
+                                <td>Example Block C</td>
+                                <td>2 Dec 2026</td>
+                                <td><span class="badge resolved">Resolved</span></td>
+                            </tr>
+                            <tr>
+                                <td>CF-0001</td>
+                                <td>
+                                <details>
+                                    <summary>Broken chair in lecture room</summary>Example description. Location: Example Block A. Submitted: 1 Dec 2026.
+                                    <form>
+                                        <label>Status
+                                        <select>
+                                            <option>Pending</option>
+                                            <option>In Progress</option>
+                                            <option selected>Resolved</option>
+                                        </select></label>
+                                    </form>
+                                </details></td>
+                                <td>Classrooms</td>
+                                <td>Example Block A</td>
+                                <td>1 Dec 2026</td>
+                                <td><span class="badge resolved">Resolved</span></td>
+                            </tr>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </main>
+        <footer>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="report.html">Report Issue</a>
+                <a href="track.html">Track Issue</a>
+                <a href="issues.html">All Issues</a>
+                <a href="login.html">Login</a>
+            </nav>
+            <p>CampusFix, a university group project. © 2026 CampusFix Project Team</p>
+        </footer>
+    </body>
+</html>
